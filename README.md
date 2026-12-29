@@ -22,7 +22,7 @@ Final-year Computer Science student in Latvia building backend services with **J
   <img src="https://skillicons.dev/icons?i=java,spring,python,fastapi,postgres,docker,maven,githubactions,git,linux&perline=10" alt="Java, Spring, Python, FastAPI, PostgreSQL, Docker, Maven, GitHub Actions, Git, Linux" />
 </p>
 <p align="center">
-  <sub>Also: SQLAlchemy · Alembic · Flyway · Testcontainers · JUnit 5 · pytest · React & TypeScript (TraceLite dashboard) · JWT · basic AWS</sub>
+  <sub>Also: SQLAlchemy · Alembic · Flyway · Testcontainers · JUnit 5 · pytest · React & TypeScript (TraceLite dashboard) · JWT</sub>
 </p>
 
 ---
@@ -33,10 +33,11 @@ Final-year Computer Science student in Latvia building backend services with **J
 |:--|:--|:--|
 | **[TraceLite](https://github.com/aref9571/tracelite)**<br><sub>Java 21 · Spring Boot · PostgreSQL · React</sub> | Error-monitoring backend that groups exceptions into issues, with a React dashboard. **v0.1.0** | SHA-256 fingerprinting · concurrency-safe ingestion · API keys · Flyway · 330+ backend tests with Testcontainers · CI |
 | **[HookLine](https://github.com/aref9571/HookLine)**<br><sub>Python 3.12 · FastAPI · PostgreSQL</sub> | Webhook delivery service with signed payloads, retries and delivery history. **v1.0.0** | PostgreSQL job queue (`SKIP LOCKED`) · HMAC signing · SSRF protection · JWT · 560+ tests, 100% coverage · Docker Compose smoke test |
-| **[JobTrackr API](https://github.com/aref9571/jobtrackr-api)**<br><sub>Java 21 · Spring Boot · PostgreSQL</sub> | REST API for tracking job applications. *In progress* | Validation and problem-detail errors · filtering, paging, sorting · status history · SQL statistics · 220+ tests |
+| **[JobTrackr API](https://github.com/aref9571/jobtrackr-api)**<br><sub>Java 21 · Spring Boot · PostgreSQL</sub> | REST API for tracking job applications. | Validation and problem-detail errors · filtering, paging, sorting · status history · SQL statistics · 220+ tests |
 | **[Java Foundations](https://github.com/aref9571/java-foundations)**<br><sub>Java 21 · JUnit 5</sub> | The JobTrackr domain built step by step in plain Java | Layered design · Streams · concurrency · 300+ tests |
 
-<sub>In progress: [Waste Sorting Vision](https://github.com/aref9571/Waste-Sorting-Vision) (image classification, PyTorch) · [TraceLite Insights](https://github.com/aref9571/tracelite-insights) (anomaly detection for TraceLite) · [Numerical Methods](https://github.com/aref9571/numerical-methods-java) (expression parser in Java)<br>
+<sub>Also: [Waste Sorting Vision](https://github.com/aref9571/Waste-Sorting-Vision) (image classification, PyTorch)<br>
+In progress: [TraceLite Insights](https://github.com/aref9571/tracelite-insights) (anomaly detection for TraceLite) · [Numerical Methods](https://github.com/aref9571/numerical-methods-java) (expression parser in Java)<br>
 Earlier Python work: [Vending Machine CLI](https://github.com/aref9571/smart-vending-machine-cli) · [Expense Tracker](https://github.com/aref9571/expense-tracker) · [Task Manager](https://github.com/aref9571/task-manager-cli)</sub>
 
 ---
@@ -46,11 +47,11 @@ Earlier Python work: [Vending Machine CLI](https://github.com/aref9571/smart-ven
 | | Role / Degree | Where | When |
 |:--:|:--|:--|:--|
 | 💼 | IT & Software Trainee *(Erasmus+)* | Istanbul Arel University, Türkiye | Jul – Aug 2026 |
-| 💼 | Backend Developer *(part-time)* | Sama Tajhiz Vira, Iran | Feb 2023 – May 2024 |
+| 💼 | Part-time Backend Team Member | Sama Tajhiz Vira, Iran | Feb 2023 – May 2024 |
 | 🎓 | BSc Computer Science · average **8.5/10** | Ventspils University of Applied Sciences, Latvia | 2024 – 2027 |
 | 🎓 | Erasmus+ Exchange · average **4.42/5** | University of Oulu, Finland | Aug 2025 – Jun 2026 |
 
-<sub>Certificates: Python for Everybody (University of Michigan) · OOP in Python (Duke) · Production ML Systems (Google Cloud)<br>
+<sub>Certificates: Python for Everybody courses 1 to 3 (University of Michigan) · OOP in Python (Duke) · Production ML Systems (Google Cloud)<br>
 Languages: Persian (native) · English (professional)</sub>
 
 ---
